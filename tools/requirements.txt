@@ -1,0 +1,3 @@
+# Python packages for tools/prep_character.py. The firmware's own libraries
+# are in platformio.ini (lib_deps).
+Pillow
